@@ -33,9 +33,17 @@
 
 - Built strictly for `gold` hardware; some advanced HyperOS-exclusive modes may have minor quirks on AOSP.
 - Wide-angle camera is not working.
+- Slow motion is not working.
+- Night mode is not working.
+- Macro mode is not working.
 
 ---
 
+## 🔧 Fixes / Troubleshooting
+
+- If the camera crashes or force-closes after enabling any of the buggy modes above, **clear the Camera app data** and reopen it.
+
+---
 ## 🙏 Credits
 
 - **Asnalstan** — Original `gold` camera base creator
