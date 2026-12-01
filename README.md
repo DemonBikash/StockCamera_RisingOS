@@ -36,6 +36,7 @@
 - Slow motion is not working.
 - Night mode is not working.
 - Macro mode is not working.
+- Tint Shift is not working
 
 ---
 
