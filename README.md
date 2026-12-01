@@ -1,10 +1,13 @@
-# StockCamera_RisingOS
 # HyperOS Stock Camera Port for RisingOS
 
 - **Device:** Poco X6 Neo / Redmi Note 13 5G (`gold`)
 - **Target ROM:** RisingOS (AOSP)
 - **Version:** `v1.0-Clean`
 - **Maintainer:** Bikash
+
+## 📥 Download
+
+👉 [**Download Latest Release (`v1.0-Clean`)**](https://github.com/DemonBikash/StockCamera_RisingOS/releases/latest)
 
 ---
 
@@ -20,10 +23,9 @@
 
 ## ⚠️ Requirements & Installation
 
-1. **Mountify / Hybrid Mount** metamodule is required on **KernelSU Next**.
-2. Flash this module in KernelSU Next.
-3. Tap the **Action** button on Mountify and **Reboot** your device.
-4. If needed, manually turn off *"Umount modules"* for Camera in KernelSU Next settings.
+1. **Install Mountify / Hybrid Mount metamodule first and reboot once, then flash this module** in **KernelSU Next**.
+2. After flashing, tap the **Action** button on Mountify and **Reboot** your device.
+3. If needed, manually turn off *"Umount modules"* for Camera in KernelSU Next settings.
 
 ---
 
